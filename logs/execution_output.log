@@ -1,0 +1,21 @@
+=== CUDA Batch Image Processor ===
+Device: NVIDIA L4 | SMs: 58 | Global Mem: 22593 MB
+Filter Mode: pipeline
+
+Generating 10 high-resolution (2048x2048) PGM images in data/input...
+[OK] sample_image_3.pgm (2048x2048) -> Kernel Time: 0.12912 ms
+[OK] sample_image_7.pgm (2048x2048) -> Kernel Time: 0.122464 ms
+[OK] sample_image_5.pgm (2048x2048) -> Kernel Time: 0.125472 ms
+[OK] sample_image_10.pgm (2048x2048) -> Kernel Time: 0.119744 ms
+[OK] sample_image_1.pgm (2048x2048) -> Kernel Time: 0.121568 ms
+[OK] sample_image_9.pgm (2048x2048) -> Kernel Time: 0.12208 ms
+[OK] sample_image_4.pgm (2048x2048) -> Kernel Time: 0.123104 ms
+[OK] sample_image_8.pgm (2048x2048) -> Kernel Time: 0.119392 ms
+[OK] sample_image_6.pgm (2048x2048) -> Kernel Time: 0.123904 ms
+[OK] sample_image_2.pgm (2048x2048) -> Kernel Time: 0.123264 ms
+
+=== Execution Summary ===
+Images Processed : 10
+Total Pixels     : 41.943 MP
+Total GPU Time   : 1.23011 ms
+GPU Throughput   : 34096.9 MP/s
